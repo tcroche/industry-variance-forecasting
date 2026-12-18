@@ -4,6 +4,8 @@ Can daily returns improve five-session variance forecasts over a pooled HAR regr
 
 Both networks used signed and squared industry and market returns over 66 sessions. HAR used three historical variance measures. The difference in inputs limits how much of the gain we can attribute to the architectures.
 
+Read the [report](report/main.pdf), five pages plus references.
+
 ## Held-out results
 
 | Model | Log variance MSE ↓ | QLIKE ↓ | MSE reduction vs. HAR |
@@ -39,6 +41,6 @@ The checks reconcile the calendar, seed summaries, mean losses and paired standa
 
 Théo Crochemar, Filip Lurka and Eric Kambire · CentraleSupélec · Deep Learning group project, 2026.
 
-This repository covers the four models in the original evaluation. Subsequent regime analysis and the exploratory Chronos benchmark fall outside this release. The study measures forecast accuracy and does not evaluate trading performance.
+The [report](report/main.pdf) presents the full study. This repository holds the code and result tables for the four models in its planned evaluation. Tables 1 to 3 and Figure 3 of the report can be rebuilt from the files in `report/`. Sections 7 and 8 describe analyses run after that evaluation: exploratory validation checks, a regime breakdown and a zero-shot Chronos benchmark. Their code and tables fall outside this release, as do the per-epoch training histories behind Figure 2. The study measures forecast accuracy and does not evaluate trading performance.
 
-Data source · [Kenneth R. French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html). See the [software license](LICENSE).
+Data source · [Kenneth R. French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html). The [MIT license](LICENSE) covers the code. The report is © 2026 its three authors and is not covered by that license.

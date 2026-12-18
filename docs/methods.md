@@ -20,7 +20,7 @@ We compared six input and history combinations per architecture, each with seeds
 
 ![Seed dispersion across input choices and lookbacks](../report/validation_ablations_24.png)
 
-The market-masked control holds input dimensions fixed. At the original learning rate of 0.003 and patience of three epochs, adding market channels reduced validation MSE by 2.73% for the LSTM and 2.21% for the CNN. Two exploratory follow-ups on reused validation dates reversed the mean CNN effect. One replayed the saved training histories with a patience of one epoch. The other refitted the CNN at a learning rate of 0.001. This limits the generality of the ablation. Neither follow-up altered model selection, and both fall outside this release.
+The market-masked control holds input dimensions fixed. At the original learning rate of 0.003 and patience of three epochs, adding market channels reduced validation MSE by 2.73% for the LSTM and 2.21% for the CNN. Two exploratory follow-ups on reused validation dates reversed the mean CNN effect. One replayed the saved training histories with a patience of one epoch. The other refitted the CNN at a learning rate of 0.001. This limits the generality of the ablation. Neither follow-up altered model selection. Section 7 of the [report](../report/main.pdf) details both. The runs themselves fall outside this release.
 
 The [frozen protocol](../report/frozen_protocol.json) records the pre-test review state. The [execution manifest](../report/test_manifest.json) records the completed evaluation without refitting. Paths to checkpoints in the protocol refer to the original experiment archive.
 
@@ -38,4 +38,4 @@ For each pair we subtract the reference loss on every date. We estimate the stan
 
 The evidence for improvement over HAR is stronger than the evidence for a particular network ranking. The networks also had access to richer daily information, including market returns.
 
-[All paired estimates](../report/test_comparisons.csv) · [Reproduction guide](reproduction.md) · [Overview](../README.md)
+[All paired estimates](../report/test_comparisons.csv) · [Report](../report/main.pdf) · [Reproduction guide](reproduction.md) · [Overview](../README.md)
