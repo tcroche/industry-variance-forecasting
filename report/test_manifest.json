@@ -1,0 +1,49 @@
+{
+  "status": "evaluated_once",
+  "group_approval_reported": "2026-12-16",
+  "explicit_authorization": "2026-12-16",
+  "started_utc": "2026-12-16T17:42:37.628371+00:00",
+  "protocol_sha256_lf": "85d0c88427cb67979cffddecbc8e82abfd930b8babb6435ff02f2962d177563a",
+  "processed_data_sha256": "24cd5cc58bc8616d6dc0e3c82a996e850421a3b38bb2a141c712f91f66205725",
+  "checkpoint_hashes_verified": 6,
+  "refit": false,
+  "selection_on_test": false,
+  "forecast_blocks": 502,
+  "industries": 49,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "first_forecast": "2016-01-05",
+  "last_forecast": "2025-12-19",
+  "first_target": "2016-01-06",
+  "last_target": "2025-12-29",
+  "versions": {
+    "python": "3.12.7",
+    "torch": "2.7.0+cpu",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3"
+  },
+  "threads": 4,
+  "target_precision": "Original scoring pipeline: float64 benchmarks, float32 then float64 networks",
+  "predictions_sha256_local": "d980ba569615540edcdcdd325ac631756d06094ffa02f0935f8d5f0d73b5202d",
+  "tables_sha256_lf": {
+    "test_summary.csv": "c440d6ebc091f83557147785e4ff3991a862131d839ad97c81c9ac80d4c107e7",
+    "test_seed_scores.csv": "e86c648f538a3180c3bcdda4e3b280cfa8f84825c03d499e54a21061dec4c71b",
+    "test_blocks.csv": "8044593e4079d5741c9bc63b849d08c15cad9bb8b891d466c731ea015d8678b2",
+    "test_comparisons.csv": "f8c36d6a6077d7540b426a194ce8ef95c52981b134f7bd14bd1a3ecd4ddde24e",
+    "test_calendar.csv": "5b98be13a27650276be7f253f444d682371038d63a5cdd521966de5feb0556f6"
+  },
+  "code_sha256_lf": {
+    "scripts/evaluate_final.py": "dab24eff3df62d4f8a1fbc14c4214e731719b009569595353279193fe3f193fb",
+    "scripts/rehearse_validation.py": "9d6ff3876ee75df3fdd164c287888b8e9771234bb42524a22151eedc8a076f2b",
+    "src/baselines.py": "6ecf4a3abf0e24be419d78654e937044c1cc0d771bf4c4a916fabb4b43e4fa1d",
+    "src/data.py": "6b0cc0baad107219a0911dcb810a41f4165faa58bec998fecb85931c641a34d6",
+    "src/dataset.py": "1a64339f44adf7c6eff3df8e5b1c2a8ed5f9f916b7fcf8cf3d98ed5cce4de471",
+    "src/evaluation.py": "df8b91ed939d57d0005f21cf05ea71d9786210794f5cf96de72b744986d5d55c",
+    "src/frozen.py": "61ad06c1736e29f08bcbd3dfab45fd52cd95b565132ab14c3498c5bdad7fcf65",
+    "src/models.py": "7299bb0121f80b4252fcb85f0d83f20eff6b4bfb79d19874b2ae1f6e25c75a25",
+    "src/train.py": "1737e054028986dcc726e2de771d4c4b483ebbb45c9ccc97a8c9da68fa5c8590"
+  }
+}

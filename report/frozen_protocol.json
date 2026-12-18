@@ -1,0 +1,205 @@
+{
+  "original": {
+    "batch_size": 512,
+    "learning_rate": 0.003,
+    "max_epochs": 12,
+    "patience": 3,
+    "clip_norm": 1.0
+  },
+  "extended": {
+    "batch_size": 512,
+    "learning_rate": 0.003,
+    "max_epochs": 24,
+    "patience": 3,
+    "clip_norm": 1.0
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "torch": "2.7.0+cpu",
+  "data_sha256": "24cd5cc58bc8616d6dc0e3c82a996e850421a3b38bb2a141c712f91f66205725",
+  "selection": "Minimum mean validation log-RV MSE over three seeds per architecture at cap 24",
+  "tie_break": "Fewer parameters, then shorter history, then alphabetical input label",
+  "models": {
+    "cnn": {
+      "inputs": "market",
+      "lookback": 66,
+      "parameters": 1475,
+      "checkpoints": [
+        {
+          "seed": 0,
+          "epoch": 6,
+          "file": "results/validation/20261212_172601_683226/cnn_market_0.pt",
+          "sha256": "d55ad9f8e482f6303cb87d22e2675f53fd553a42700de70a5751450f392255df",
+          "channel_mean": [
+            0.00048065849114209414,
+            0.00017385654791723937,
+            0.0004615577345248312,
+            9.010402573039755e-05
+          ],
+          "channel_std": [
+            0.013176703825592995,
+            0.0006579718319699168,
+            0.009481086395680904,
+            0.00039606005884706974
+          ]
+        },
+        {
+          "seed": 1,
+          "epoch": 10,
+          "file": "results/budget/20261212_180129_052935/66/cnn_market_1.pt",
+          "sha256": "11ab6f356aea6f3eda0f88abc1eeb737fb7fa19a08df85e03a041ddf40200285",
+          "channel_mean": [
+            0.00048065849114209414,
+            0.00017385654791723937,
+            0.0004615577345248312,
+            9.010402573039755e-05
+          ],
+          "channel_std": [
+            0.013176703825592995,
+            0.0006579718319699168,
+            0.009481086395680904,
+            0.00039606005884706974
+          ]
+        },
+        {
+          "seed": 2,
+          "epoch": 12,
+          "file": "results/budget/20261212_180129_052935/66/cnn_market_2.pt",
+          "sha256": "88a6ac773d6160579ee571574aac342430e84128b2bf9b3001ea86bcb5976480",
+          "channel_mean": [
+            0.00048065849114209414,
+            0.00017385654791723937,
+            0.0004615577345248312,
+            9.010402573039755e-05
+          ],
+          "channel_std": [
+            0.013176703825592995,
+            0.0006579718319699168,
+            0.009481086395680904,
+            0.00039606005884706974
+          ]
+        }
+      ]
+    },
+    "lstm": {
+      "inputs": "market",
+      "lookback": 66,
+      "parameters": 1425,
+      "checkpoints": [
+        {
+          "seed": 0,
+          "epoch": 4,
+          "file": "results/validation/20261212_172601_683226/lstm_market_0.pt",
+          "sha256": "3ad9bad2f6e4fff065e68f46ea884aedcb9127bd9577d772347c8f6ad742fffd",
+          "channel_mean": [
+            0.00048065849114209414,
+            0.00017385654791723937,
+            0.0004615577345248312,
+            9.010402573039755e-05
+          ],
+          "channel_std": [
+            0.013176703825592995,
+            0.0006579718319699168,
+            0.009481086395680904,
+            0.00039606005884706974
+          ]
+        },
+        {
+          "seed": 1,
+          "epoch": 6,
+          "file": "results/validation/20261212_172601_683226/lstm_market_1.pt",
+          "sha256": "7ec0258bc6959c9420d82fd5dfa4d8769fefa8828780ae1aa11506e5a4360548",
+          "channel_mean": [
+            0.00048065849114209414,
+            0.00017385654791723937,
+            0.0004615577345248312,
+            9.010402573039755e-05
+          ],
+          "channel_std": [
+            0.013176703825592995,
+            0.0006579718319699168,
+            0.009481086395680904,
+            0.00039606005884706974
+          ]
+        },
+        {
+          "seed": 2,
+          "epoch": 3,
+          "file": "results/validation/20261212_172601_683226/lstm_market_2.pt",
+          "sha256": "47b79af3252eb438466f96ea298277de7a82c1468d16ae986983ecc43f611303",
+          "channel_mean": [
+            0.00048065849114209414,
+            0.00017385654791723937,
+            0.0004615577345248312,
+            9.010402573039755e-05
+          ],
+          "channel_std": [
+            0.013176703825592995,
+            0.0006579718319699168,
+            0.009481086395680904,
+            0.00039606005884706974
+          ]
+        }
+      ]
+    }
+  },
+  "har": {
+    "windows": [
+      5,
+      22,
+      66
+    ],
+    "coefficients_intercept_first": [
+      -2.9140824434549697,
+      0.12694930457647435,
+      0.25400965489471805,
+      0.47722236966629866
+    ]
+  },
+  "evaluation": {
+    "status": "frozen_for_review",
+    "test_start": "2016-01-01",
+    "test_end": "2025-12-31",
+    "horizon_sessions": 5,
+    "refit": false,
+    "primary_metric": "mse_log_rv",
+    "secondary_metric": "qlike",
+    "validation_blocks": 502,
+    "industries": 49,
+    "weight_selection": "First minimum validation MSE per seed, patience 3, cap 24",
+    "persistence": "previous five-session realized variance",
+    "metrics": [
+      "mse_log_rv",
+      "qlike"
+    ],
+    "variance_forecast": "exp(predicted log RV)",
+    "aggregation": "Average losses over industries, then seeds within each block, then blocks.",
+    "comparisons_model_minus_reference": [
+      [
+        "har",
+        "persistence"
+      ],
+      [
+        "lstm",
+        "har"
+      ],
+      [
+        "cnn",
+        "har"
+      ],
+      [
+        "cnn",
+        "lstm"
+      ]
+    ],
+    "standard_error": {
+      "method": "Newey-West",
+      "weights": "Bartlett",
+      "lags": 5,
+      "finite_sample_correction": false
+    }
+  }
+}

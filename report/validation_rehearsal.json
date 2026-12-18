@@ -1,0 +1,24 @@
+{
+  "split": "validation",
+  "last_target": "2015-12-28",
+  "protocol_sha256_lf": "85d0c88427cb67979cffddecbc8e82abfd930b8babb6435ff02f2962d177563a",
+  "prefix_sha256_lf": "b2f166651a19642001a8a4a88fdc6d82359e8d2e2c0e4056792a2424e891f1fe",
+  "torch": "2.7.0+cpu",
+  "refit": false,
+  "blocks": 502,
+  "industries": 49,
+  "neural_predictions": 147588,
+  "baseline_predictions": 49196,
+  "absolute_tolerance": 1e-10,
+  "max_absolute_discrepancy": {
+    "seed_scores": 4.941602682606572e-13,
+    "seed_sd": 2.475222717762682e-13,
+    "model_means": 1.3431478151915144e-12,
+    "block_losses": 4.5769610323986853e-11,
+    "paired_statistics": 2.386424391431774e-13
+  },
+  "max_seed_mean_change_with_float64_target": {
+    "mse_log_rv": 3.089896227770339e-09,
+    "qlike": 2.5872168851748256e-09
+  }
+}
